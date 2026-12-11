@@ -27,8 +27,8 @@
         "@types/express": "^5.0.3",
         "@types/node": "^24.0.13",
         "@types/ws": "^8.18.1",
-        "@typescript-eslint/eslint-plugin": "^8.36.0",
-        "@typescript-eslint/parser": "^8.36.0",
+        "@typescript-eslint/eslint-plugin": "^8.75.0",
+        "@typescript-eslint/parser": "^8.75.0",
         "chokidar": "^4.0.3",
         "cross-env": "^7.0.3",
         "esbuild": "^0.28.2",
@@ -38,6 +38,6 @@
         "globals": "^16.3.0",
         "prettier": "^3.6.2",
         "typescript": "^5.3.3",
-        "typescript-eslint": "^8.36.0"
+        "typescript-eslint": "^8.75.0"
     }
 }
